@@ -1,4 +1,4 @@
-`BINARYNAME_OS_ARCH`
+`COMMAND_OS_ARCH`
 
 > For Windows file, append .exe to file name
 
