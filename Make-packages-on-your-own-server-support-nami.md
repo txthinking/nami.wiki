@@ -17,4 +17,4 @@ Put `nami.json` to your server: `https://` `any.domain.com/any/path` `/nami.json
 }
 ```
 
-## binary_file_name_format
+See [binary_file_name_format](https://github.com/txthinking/nami/wiki/Binary-file-name-format)
