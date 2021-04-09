@@ -36,3 +36,9 @@ Put all binary files into a directory
 ```
 $ nami release github.com/username/repo any_version_string /path/to/binaries/directory/
 ```
+
+### User can install via nami
+
+```
+$ nami install github.com/username/repo
+```
