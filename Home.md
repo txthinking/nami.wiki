@@ -23,7 +23,7 @@ File name format: `COMMAND_OS_ARCH`
 
 Example: `brook_linux_amd64`, `brook_windows_amd64.exe`
 
-## Upload binary files to Github Releases via Nami
+## Or upload binary files to Github Releases via Nami
 
 Config github.token
 
