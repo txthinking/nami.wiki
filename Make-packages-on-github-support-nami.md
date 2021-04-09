@@ -4,6 +4,12 @@ See [binary_file_name_format](https://github.com/txthinking/nami/wiki/Binary-fil
 
 ## Or release using nami
 
+Config github.token
+
+```
+$ nami config github.token <TOKEN>
+```
+
 Put all binary files into a directory
 
 ```
