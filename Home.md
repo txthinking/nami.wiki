@@ -25,6 +25,13 @@ Example: `brook_linux_amd64`, `brook_windows_amd64.exe`
 
 **❤️That's all you have to do. END❤️**
 
+
+## User can install via nami
+
+```
+$ nami install github.com/username/repo
+```
+
 ## Or upload binary files to Github Releases via Nami
 
 Config github.token
@@ -39,10 +46,4 @@ Put all binary files into a directory
 $ nami release github.com/username/repo any_version_string /path/to/binaries/directory/
 ```
 
-## User can install via nami
-
-```
-$ nami install github.com/username/repo
-```
-
-[Want to use your own server?](Own-Server)
+> [Want to use your own server?](Own-Server)
