@@ -1,6 +1,6 @@
-## Just upload binary files into Github Releases. File name format:
+## Just upload binary files into Github Releases
 
-`COMMAND_OS_ARCH`
+File name format: `COMMAND_OS_ARCH`
 
 | OS        | ARCH     |
 | --------- | -------- |
