@@ -1,4 +1,4 @@
-## Just upload binary files into Github Releases
+## All you have to do: just upload binary files into Github Releases
 
 File name format: `COMMAND_OS_ARCH`
 
@@ -23,8 +23,7 @@ File name format: `COMMAND_OS_ARCH`
 
 Example: `brook_linux_amd64`, `brook_windows_amd64.exe`
 
-**❤️That's all you have to do. END❤️**
-
+**❤️That's all. END❤️**
 
 ## User can install via nami
 
