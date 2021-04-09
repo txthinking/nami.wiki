@@ -1,8 +1,29 @@
-## Just put your binary files into github releases
+## Just upload binary files into Github Releases. File name format:
 
-See [binary_file_name_format](https://github.com/txthinking/nami/wiki/Binary-file-name-format)
+`COMMAND_OS_ARCH`
 
-## Or release using nami
+| OS        | ARCH     |
+| --------- | -------- |
+| darwin    | 386      |
+| darwin    | amd64    |
+| freebsd   | 386      |
+| freebsd   | amd64    |
+| linux     | 386      |
+| linux     | amd64    |
+| linux     | arm64    |
+| netbsd    | 386      |
+| netbsd    | amd64    |
+| openbsd   | 386      |
+| openbsd   | amd64    |
+| openbsd   | arm64    |
+| windows   | 386      |
+| windows   | amd64    |
+
+> For Windows file, append .exe to file name
+
+Example: `brook_linux_amd64`, `brook_windows_amd64.exe`
+
+## Upload binary files to Github Releases via Nami
 
 Config github.token
 
