@@ -8,7 +8,7 @@ Put `nami.json` to your server: `https://any.domain.com/any/path/nami.json`
 
 ```
 {
-    "version": "latest_version_string_in_any_format",
+    "version": "v1.0.0",
     "files": [
         "https://any.any.domain.com/any/any/path/BINARY_FILE"
     ]
