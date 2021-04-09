@@ -29,7 +29,7 @@ Example: `brook_linux_amd64`, `brook_windows_amd64.exe`
 ## User can install via nami
 
 ```
-$ nami install github.com/username/repo
+$ nami install github.com/yourusername/reponame
 ```
 
 ## Or upload binary files to Github Releases via Nami
@@ -43,7 +43,7 @@ $ nami config github.token <TOKEN>
 Put all binary files into a directory
 
 ```
-$ nami release github.com/username/repo any_version_string /path/to/binaries/directory/
+$ nami release github.com/yourusername/reponame any_version_string /path/to/binaries/directory/
 ```
 
 > [Want to use your own server?](Own-Server)
