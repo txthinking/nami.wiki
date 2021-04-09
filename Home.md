@@ -42,7 +42,7 @@ $ nami config github.token <TOKEN>
 Put all binary files into a directory
 
 ```
-$ nami release github.com/yourusername/reponame any_version_string /path/to/binaries/directory/
+$ nami release github.com/yourusername/reponame v1.0.0 /path/to/binaries/
 ```
 
 > [Want to use your own server?](Own-Server)
