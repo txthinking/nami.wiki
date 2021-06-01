@@ -23,7 +23,7 @@ Binary file name format: `COMMAND_OS_ARCH`
 
 | OS        | ARCH     |
 | --------- | -------- |
-| darwin    | 386      |
+| darwin    | arm64    |
 | darwin    | amd64    |
 | freebsd   | 386      |
 | freebsd   | amd64    |
